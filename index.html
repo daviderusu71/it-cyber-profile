@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <title>IT Cyber Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button id="theme-toggle">🌙</button>
+    <canvas id="bg"></canvas>
+
+    <!-- HERO -->
+    <section id="hero" class="section hero" data-animate>
+      <img src="img/profile.jpg" alt="Profile" class="profile-img" />
+      <h1>David Rusu</h1>
+      <p class="title">
+        <span id="typing"></span>
+      </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about" data-animate>
+      <h2 data-ro="About Me" data-en="About Me">About Me</h2>
+
+      <p
+        data-ro="Sunt pasionat de IT și web development."
+        data-en="I am passionate about IT and web development."
+      >
+        Sunt pasionat de IT și web development.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills" data-animate>
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Responsive Design</span>
+        <span>Flexbox</span>
+        <span>CSS Grid</span>
+        <span>Animations</span>
+        <span>Git & GitHub</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects" data-animate>
+      <h2>Projects</h2>
+      <div class="projects-container">
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="img/project1.jpg" alt="Project" />
+              <div class="overlay"></div>
+              <h3>Project One</h3>
+            </div>
+            <div class="card-back">
+              <p>Website modern IT</p>
+              <a href="#" class="btn">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="img/project2.jpg" alt="Project" />
+              <div class="overlay"></div>
+              <h3>Project One</h3>
+            </div>
+            <div class="card-back">
+              <p>Cyber UI Design</p>
+              <a href="#" class="btn">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="card-inner">
+            <div class="card-front">
+              <img src="img/project3.jpg" alt="Project" />
+              <div class="overlay"></div>
+              <h3>Project One</h3>
+            </div>
+            <div class="card-back">
+              <p>JavaScript App</p>
+              <a href="#" class="btn">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact" data-animate>
+      <h2>Contact</h2>
+      <p>Email: davidrusu556@gmail.com</p>
+      <p>Phone: +39 3478593182</p>
+    </section>
+
+    <nav class="navbar">
+      <div class="logo">DEV<span>.</span></div>
+      <ul>
+        <li>
+          <a href="#hero">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3l9 8h-3v10h-5v-6H11v6H6V11H3z" />
+            </svg>
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#about">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4 0-8 2-8 5v1h16v-1c0-3-4-5-8-5z"
+              />
+            </svg>
+            About
+          </a>
+        </li>
+        <li>
+          <a href="#skills">
+            <svg viewBox="0 0 24 24">
+              <path d="M3 3h18v4H3zm0 7h18v4H3zm0 7h18v4H3z" />
+            </svg>
+            Skills
+          </a>
+        </li>
+        <li>
+          <a href="#projects">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z" />
+            </svg>
+            Projects
+          </a>
+        </li>
+        <li>
+          <a href="#contact">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M21 8V7l-3 2-2-1-4 2-4-2-2 1-3-2v1l3 2 2-1 4 2 4-2 2 1z"
+              />
+            </svg>
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <footer class="footer">
+      <button id="lang-toggle" class="lang-btn">RO</button>
+
+      <p>© 2026 David Rusu. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.1 3.29 9.42 7.86 10.95.57.1.78-.25.78-.56v-2c-3.2.7-3.87-1.55-3.87-1.55-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.2 1.76 1.2 1.02 1.75 2.68 1.25 3.33.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.29-5.23-5.74 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.5.12-3.13 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.64 1.63.24 2.83.12 3.13.75.81 1.2 1.84 1.2 3.11 0 4.46-2.69 5.45-5.25 5.73.42.36.78 1.07.78 2.16v3.2c0 .31.2.66.79.55A11.52 11.52 0 0 0 23.5 12C23.5 5.74 18.27.5 12 .5z"
+            />
+          </svg>
+        </a>
+
+        <a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.75-2.05 4 0 4.7 2.6 4.7 6v6.35h-4v-5.6c0-1.34 0-3.05-1.86-3.05-1.87 0-2.15 1.45-2.15 2.95v5.7H9z"
+            />
+          </svg>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.6A2.9 2.9 0 1 1 14.9 12 2.9 2.9 0 0 1 12 14.9zm4.9-7.9a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z"
+            />
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
